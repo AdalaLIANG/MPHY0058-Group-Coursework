@@ -14,6 +14,11 @@ Run **0. Setup** first to load the imports and define the data paths.
 
 ### Problem 1 – Optical sensor signal
 
+| Section | What to run or read | Expected output for the supplied CSV |
+| --- | --- | --- |
+| 1.2 | Subtract the mean, apply a Hann window and use the FFT to find the strongest peak between 0.7 and 3.0 Hz. | An FFT spectrum with a peak at **0.921 Hz**, corresponding to an estimated heart rate of **55.3 bpm**. |
+| 1.3 | Read the discussion of the FFT result, possible sources of error and suggested improvements. | |
+
 ### Problem 2 – Finger video
 
 | Section | What to run or read | Expected output for the supplied video |
@@ -31,7 +36,7 @@ Run **0. Setup** first to load the imports and define the data paths.
 ## Contributors
 | Name | GitHub username | Contribution |
 | --- | --- | --- |
-| | | |
+| Han Zheng | HANZHENG0114 | Optical signal FFT and discussion (1.2–1.3) |
 | | | |
 | Adala Liang | AdalaLIANG | Video loading and grayscale analysis (2.0–2.1), shared discussion (2.3) |
 | Shuyan Ding | shuyanding0815 | Video heart rate estimation (2.2), shared discussion (2.3) |
