@@ -40,5 +40,5 @@ Run **0. Setup** first to load the imports and define the data paths.
 | | | |
 | Adala Liang | AdalaLIANG | Video loading and grayscale analysis (2.0–2.1), shared discussion (2.3) |
 | Shuyan Ding | shuyanding0815 | Video heart rate estimation (2.2), shared discussion (2.3) |
-| | | |
+| Clive Li | C1ive-LIII | Part C: validation, results comparison and notebook summary |
 
