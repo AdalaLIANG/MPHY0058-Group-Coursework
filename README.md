@@ -1,6 +1,6 @@
 # MPHY0058 Group Coursework – Heart Rate Estimation from an Optical Sensor and a Finger Video
 
-This project estimates heart rate from two recordings: a time series of reflected light intensity from an optical sensor (Problem 1) and a video of a finger placed over a camera lens (Problem 2). The analysis is in [heart_rate.ipynb](heart_rate.ipynb), and the group report is in [report.docx](report.docx).
+This project estimates heart rate from two recordings: a time series of reflected light intensity from an optical sensor (Problem 1) and a video of a finger placed over a camera lens (Problem 2). The analysis is in [heart_rate.ipynb](heart_rate.ipynb), and the group report is in [report.pdf](report.pdf).
 
 ## Setup and data files
 
